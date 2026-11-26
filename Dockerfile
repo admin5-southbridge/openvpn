@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-ARG ALPINE_VERSION=3.21
+ARG ALPINE_VERSION=3.24
 FROM alpine:${ALPINE_VERSION}
 
 LABEL org.opencontainers.image.title="openvpn"
