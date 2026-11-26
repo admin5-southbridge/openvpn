@@ -54,7 +54,7 @@ jobs:
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
           build-args: |
-            ALPINE_VERSION=3.21
+            ALPINE_VERSION=3.24
           cache-from: type=gha
           cache-to: type=gha,mode=max
           provenance: true
